@@ -4,9 +4,9 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Apophuy Menu 0.1.4\n"
+"Project-Id-Version: Apophuy Menu 0.1.5\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-05 20:36+0300\n"
+"POT-Creation-Date: 2026-12-29 14:05+0300\n"
 "PO-Revision-Date: 2026-10-04 19:47+0300\n"
 "Last-Translator: Apophuy\n"
 "Language-Team: English\n"
@@ -28,12 +28,12 @@ msgstr "Remove %1 from Favorites"
 msgid "Add %1 to Favorites"
 msgstr "Add %1 to Favorites"
 
-#: package/contents/ui/CategoryDelegate.qml:39
+#: package/contents/ui/CategoryDelegate.qml:66
 msgid "Show applications in %1"
 msgstr "Show applications in %1"
 
-#: package/contents/ui/CompactRepresentation.qml:31
-#: package/contents/ui/main.qml:21
+#: package/contents/ui/CompactRepresentation.qml:48
+#: package/contents/ui/main.qml:22
 msgid "Apophuy Menu"
 msgstr "Apophuy Menu"
 
@@ -109,19 +109,19 @@ msgstr "Choose penguin color"
 msgid "Show favorite applications"
 msgstr "Show favorite applications"
 
-#: package/contents/ui/FullRepresentation.qml:225
+#: package/contents/ui/FullRepresentation.qml:224
 msgid "Favorites"
 msgstr "Favorites"
 
-#: package/contents/ui/FullRepresentation.qml:280
+#: package/contents/ui/FullRepresentation.qml:295
 msgid "No search results"
 msgstr "No search results"
 
-#: package/contents/ui/FullRepresentation.qml:280
+#: package/contents/ui/FullRepresentation.qml:295
 msgid "No favorite applications"
 msgstr "No favorite applications"
 
-#: package/contents/ui/FullRepresentation.qml:280
+#: package/contents/ui/FullRepresentation.qml:295
 msgid "No applications in this category"
 msgstr "No applications in this category"
 
@@ -141,6 +141,10 @@ msgstr "Session"
 msgid "Power"
 msgstr "Power"
 
-#: package/contents/ui/main.qml:22
+#: package/contents/ui/main.qml:23
 msgid "Open the Apophuy menu"
 msgstr "Open the Apophuy menu"
+
+#: package/contents/ui/main.qml:86
+msgid "Edit Applications…"
+msgstr "Edit Applications…"
