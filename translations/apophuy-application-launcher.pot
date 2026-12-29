@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Apophuy Menu\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-05 20:37+0300\n"
+"POT-Creation-Date: 2026-12-29 14:05+0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -29,12 +29,12 @@ msgstr ""
 msgid "Add %1 to Favorites"
 msgstr ""
 
-#: package/contents/ui/CategoryDelegate.qml:39
+#: package/contents/ui/CategoryDelegate.qml:66
 msgid "Show applications in %1"
 msgstr ""
 
-#: package/contents/ui/CompactRepresentation.qml:31
-#: package/contents/ui/main.qml:21
+#: package/contents/ui/CompactRepresentation.qml:48
+#: package/contents/ui/main.qml:22
 msgid "Apophuy Menu"
 msgstr ""
 
@@ -110,19 +110,19 @@ msgstr ""
 msgid "Show favorite applications"
 msgstr ""
 
-#: package/contents/ui/FullRepresentation.qml:225
+#: package/contents/ui/FullRepresentation.qml:224
 msgid "Favorites"
 msgstr ""
 
-#: package/contents/ui/FullRepresentation.qml:280
+#: package/contents/ui/FullRepresentation.qml:295
 msgid "No search results"
 msgstr ""
 
-#: package/contents/ui/FullRepresentation.qml:280
+#: package/contents/ui/FullRepresentation.qml:295
 msgid "No favorite applications"
 msgstr ""
 
-#: package/contents/ui/FullRepresentation.qml:280
+#: package/contents/ui/FullRepresentation.qml:295
 msgid "No applications in this category"
 msgstr ""
 
@@ -142,6 +142,10 @@ msgstr ""
 msgid "Power"
 msgstr ""
 
-#: package/contents/ui/main.qml:22
+#: package/contents/ui/main.qml:23
 msgid "Open the Apophuy menu"
+msgstr ""
+
+#: package/contents/ui/main.qml:86
+msgid "Edit Applications…"
 msgstr ""

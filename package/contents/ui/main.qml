@@ -7,6 +7,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import org.kde.kirigami as Kirigami
+import org.kde.plasma.core as PlasmaCore
 import org.kde.plasma.private.kicker as Kicker
 import org.kde.plasma.plasmoid
 
@@ -75,6 +76,19 @@ PlasmoidItem {
     }
 
     readonly property Kicker.SystemModel systemModel: Kicker.SystemModel {}
+
+    Kicker.ProcessRunner {
+        id: processRunner
+    }
+
+    Plasmoid.contextualActions: [
+        PlasmaCore.Action {
+            text: i18n("Edit Applications…")
+            icon.name: "kmenuedit"
+            visible: Plasmoid.immutability !== PlasmaCore.Types.SystemImmutable
+            onTriggered: processRunner.runMenuEditor()
+        }
+    ]
 
     SystemPalette {
         id: systemPalette

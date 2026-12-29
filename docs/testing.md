@@ -40,6 +40,18 @@ The minimal plasmoid is not accepted until all of the following pass on Wayland:
 
 Record the Plasma/libplasma versions, panel location, scale factor, display count, exact steps, and result. A popup/focus bug fix must add the reproducer to the state table before changing code.
 
+## Panel context menu
+
+With KDE Menu Editor (`kmenuedit`) installed, right-click the Apophuy Menu
+button on a Plasma Wayland panel. Verify that the native context menu contains
+**Edit Applications…** (**Редактировать меню…** in Russian) and that selecting
+it opens KDE Menu Editor. Dismiss the editor and left-click the button to verify
+that the launcher still opens normally.
+
+Version 0.1.5 was checked on an isolated Plasma 6.3.6 Wayland panel. The native
+context menu showed **Редактировать меню…**, and selecting it started KDE Menu
+Editor.
+
 ## Development commands
 
 Run the repeatable static checks from any working directory:
