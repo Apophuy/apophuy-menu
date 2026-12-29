@@ -49,6 +49,7 @@ Initial API surface:
 | Add/remove/reorder favorites | `addFavorite`, `removeFavorite`, `moveRow` |
 | Search | `Kicker.RunnerModel` with `mergeResults: true`; result model from `modelForRow(0)` |
 | System actions | `Kicker.SystemModel`, whose rows are already filtered by current system capability |
+| Edit the application menu | `Kicker.ProcessRunner.runMenuEditor()` from `Plasmoid.contextualActions`, following the installed Kickoff and Kicker applets |
 
 Direct private Kicker use should remain concentrated in `main.qml` and model-facing components. Every Plasma upgrade requires checking these types against the matching source before declaring compatibility.
 
